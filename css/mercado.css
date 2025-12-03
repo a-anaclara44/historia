@@ -1,0 +1,186 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #DDCFA8;
+    font-size: 20px;
+    line-height: 35px;
+}
+
+header{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+
+nav ul{
+    display: flex; 
+    list-style: none;
+}
+
+nav li{
+    display: block;
+    margin-left: 90px;
+}
+
+
+.logo{
+    font-weight: bold;
+    font-size: 1.7rem;
+}
+
+a{
+    text-decoration: none;
+    color: #5F696B;
+}
+
+section{
+    height: 100vh;
+    
+}
+
+.container{
+    height: 85vh;
+}
+
+.retangulo{
+    background-color: #5F696B;
+    padding: 20px 150px;
+    height: 50vh; 
+    text-align: center;
+}
+
+h2{
+    color: #DDCFA8;
+    font-size: 3rem;
+    padding: 30px;
+    word-spacing: 15px;
+    line-height: 50px;
+}
+
+h3{
+    color: #5C6149;
+    margin-bottom: 20px;
+    padding: 10px;
+}
+
+img{
+    width: 100%;
+    height: auto;
+}
+
+main{
+    display: grid;
+    row-gap: 5vh;
+    padding: 20px 150px;
+    height: 100vh;
+    text-align: justify;
+}
+
+
+.container2{
+   display: grid;
+   grid-template-columns: 1fr 1fr;
+   margin-top: 40px;
+   gap: 100px;
+   align-items: center;
+}
+
+.container2 img{
+    width: 90%;
+    height: 80%;
+}
+@media (max-width: 768px) {
+    body {
+        font-size: 18px;
+        line-height: 30px;
+    }
+    header {
+        flex-direction: column; 
+        padding: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        margin-top: 10px;
+    }
+
+    nav li {
+        margin: 5px 30px;
+    }
+
+    .retangulo {
+        padding: 20px 50px; 
+        height: 40vh; 
+    }
+
+    h2 {
+        font-size: 2.5rem;
+        padding: 15px;
+        word-spacing: 10px;
+    }
+
+    main {
+        padding: 20px 50px; 
+    }
+
+    .container2 {
+        grid-template-columns: 1fr; 
+        gap: 30px; 
+        margin-top: 20px;
+    }
+
+    .container2 img {
+        width: 100%;
+        height: auto;
+    }
+}
+
+@media (max-width: 390px) {
+    body {
+        font-size: 16px;
+        line-height: 25px;
+    }
+
+    header {
+        padding: 10px;
+    }
+
+    .logo {
+        font-size: 1.5rem; 
+    }
+    
+    nav li {
+        margin: 5px 15px;
+    }
+
+    .retangulo {
+        padding: 15px 20px; 
+        height: auto;
+    }
+
+    h2 {
+        font-size: 1.8rem; 
+        padding: 10px 0;
+        word-spacing: 5px;
+    }
+
+    main {
+        padding: 15px 20px;
+        row-gap: 3vh; 
+        height: auto; 
+    }
+    .container{
+        height: 60vh;
+    }
+    .container2 {
+        grid-template-columns: 1fr; 
+        gap: 20px; 
+    }
+}
